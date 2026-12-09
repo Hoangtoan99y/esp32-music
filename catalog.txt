@@ -1,1 +1,2 @@
 Happy Birthday|https://raw.githubusercontent.com/Hoangtoan99y/esp32-music/main/birthday.txt
+Come My Way Style|https://raw.githubusercontent.com/USERNAME/esp32-music/main/come_my_way_style.txt
