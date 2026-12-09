@@ -1,7 +1,1 @@
-ComeMyWayStyle:d=4,o=5,b=125:
-
-e,g,a,8b,8a,g,e,d,
-
-e,g,a,c6,b,a,g,e,
-
-d,e,g,a,g,e,d,2c
+ComeMyWayStyle:d=4,o=5,b=125:e,g,a,8b,8a,g,e,d,e,g,a,c6,b,a,g,e,d,e,g,a,g,e,d,2c
